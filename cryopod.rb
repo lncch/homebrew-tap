@@ -5,21 +5,21 @@
 class Cryopod < Formula
   desc "Freeze idle AI coding agent sessions to free memory, thaw them later with the same chat"
   homepage "https://github.com/lncch/cryopod"
-  version "0.2.0"
+  version "0.2.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/lncch/cryopod/releases/download/v0.2.0/cryopod_0.2.0_darwin_amd64.tar.gz"
-      sha256 "ffa150edb6a03ed63efcdaa3c8513084f82ee719939a8cff4c568eec53851074"
+      url "https://github.com/lncch/cryopod/releases/download/v0.2.1/cryopod_0.2.1_darwin_amd64.tar.gz"
+      sha256 "c2354151ff0a7996634a45fd8e8446a45c9ac6fe22de85becdcf012c8686df36"
 
       define_method(:install) do
         bin.install "cryopod"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/lncch/cryopod/releases/download/v0.2.0/cryopod_0.2.0_darwin_arm64.tar.gz"
-      sha256 "663969d9ca0571b418b34944bd294d0eace676513e302b19e854ea90f86ded3f"
+      url "https://github.com/lncch/cryopod/releases/download/v0.2.1/cryopod_0.2.1_darwin_arm64.tar.gz"
+      sha256 "d5e70e53aa20bd3672ef1aeebb106463b0917781f9b8336099dacf49e90c88bd"
 
       define_method(:install) do
         bin.install "cryopod"
@@ -29,15 +29,15 @@ class Cryopod < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/lncch/cryopod/releases/download/v0.2.0/cryopod_0.2.0_linux_amd64.tar.gz"
-      sha256 "45089c830ea161cf1679aa022e8e36a61a23f7f3557105c336bbcbd5f5f33a30"
+      url "https://github.com/lncch/cryopod/releases/download/v0.2.1/cryopod_0.2.1_linux_amd64.tar.gz"
+      sha256 "2118a54a994e3fbe5735a03a7298252e084a31976d8c8c50f41ddc68b0b79dea"
       define_method(:install) do
         bin.install "cryopod"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/lncch/cryopod/releases/download/v0.2.0/cryopod_0.2.0_linux_arm64.tar.gz"
-      sha256 "3b6b0d28f6e635160575cc0961f60a87b75bb21daebf8e0ff46f31daedb1faa5"
+      url "https://github.com/lncch/cryopod/releases/download/v0.2.1/cryopod_0.2.1_linux_arm64.tar.gz"
+      sha256 "b91c4f93d98694d574499630f85bbc1a9a47a052d97570aa6e418400c2007059"
       define_method(:install) do
         bin.install "cryopod"
       end
